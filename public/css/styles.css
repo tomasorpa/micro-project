@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  background-color: #f9f9f9;
+}
+nav{
+    display: flex;
+    justify-content: center;
+}
+nav a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: #4a148c69;
+}
+
+h1 {
+  color: #4a148c;
+  text-align: center;
+}
+
+.item {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 5px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  border-radius: 6px;
+  background-color: #fff;
+}
+#results {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem; /* espacio entre items */
+  }
+  @keyframes pulse {
+    0% {
+      background-color: #f3f3f3;
+    }
+    50% {
+      background-color: #e0e0e0;
+    }
+    100% {
+      background-color: #585858;
+    }
+  }
+  
+  /* skeleton loader style */
+  .item.skeleton {
+    height: 200px; /* or whatever size your card should be */
+    border-radius: 8px;
+    animation: pulse 1.5s infinite ease-in-out;
+  }

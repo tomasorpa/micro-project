@@ -1,0 +1,34 @@
+node_modules# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Editor folders
+.vscode/
+.idea/
+
+# Cache
+.cache/
+.next/
+out/
+coverage/
+
+# Optional (if using Mac or Windows)
+*.swp
+*.swo

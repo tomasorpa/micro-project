@@ -1,0 +1,45 @@
+[
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "description": "High‑quality over‑ear wireless headphones with noise cancellation and 30‑hour battery life.",
+      "price": 129.99,
+      "image": "/images/headphones.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Smartwatch",
+      "description": "A sleek smartwatch with heart‑rate monitoring, GPS, and water resistance.",
+      "price": 199.99,
+      "image": "/images/smartwatch.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Bluetooth Speaker",
+      "description": "Portable Bluetooth speaker with deep bass and 12‑hour playtime, perfect for outdoor activities.",
+      "price": 59.99,
+      "image": "/images/bluetooth_speaker.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Laptop Backpack",
+      "description": "Ergonomic laptop backpack with multiple compartments and water‑resistant material.",
+      "price": 89.99,
+      "image": "/images/laptop_backpack.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Gaming Mouse",
+      "description": "RGB gaming mouse with customizable buttons and ultra‑responsive sensor.",
+      "price": 49.99,
+      "image": "/images/RGB_gaming_mouse.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Mechanical Keyboard",
+      "description": "Durable mechanical keyboard with blue switches and dynamic backlighting.",
+      "price": 79.99,
+      "image": "/images/mechanical_keyboard.jpg"
+    }
+  ]
+  
